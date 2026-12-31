@@ -10,7 +10,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 8 rozhodnutí, 
 | NS SR | [2Sžr/12/2017](NS-SR-2Sžr-12-2017.md) | 30. 4. 2020 | rozsudok | § 4 | [NS-SR-2Sžr-12-2017.md](NS-SR-2Sžr-12-2017.md) |
 | NS SR | [3Sžr/4/2019](NS-SR-3Sžr-4-2019.md) | 8. 7. 2020 | rozsudok | § 3 | [NS-SR-3Sžr-4-2019.md](NS-SR-3Sžr-4-2019.md) |
 | NS SR | [4Sžr/33/2013](NS-SR-4Sžr-33-2013.md) | 9. 12. 2014 | rozsudok | § 1 | [NS-SR-4Sžr-33-2013.md](NS-SR-4Sžr-33-2013.md) |
-| NS SR | [5Cdo/129/2018](NS-SR-5Cdo-129-2018.md) | 30. 5. 2019 | rozsudok | § 2 | [NS-SR-5Cdo-129-2018.md](NS-SR-5Cdo-129-2018.md) |
+| NS SR | [5Cdo/129/2018](NS-SR-5Cdo-129-2018.md) | 30. 5. 2019 | uznesenie | § 2 | [NS-SR-5Cdo-129-2018.md](NS-SR-5Cdo-129-2018.md) |
 | NSS SR | [10Sžrk/1/2020](NSS-SR-10Sžrk-1-2020.md) | 31. 3. 2022 | rozsudok | § 4 | [NSS-SR-10Sžrk-1-2020.md](NSS-SR-10Sžrk-1-2020.md) |
 | NSS SR | [1Svk/13/2022](NSS-SR-1Svk-13-2022.md) | 29. 2. 2024 | rozsudok | § 6 | [NSS-SR-1Svk-13-2022.md](NSS-SR-1Svk-13-2022.md) |
 | NSS SR | [5Sžrk/2/2021](NSS-SR-5Sžrk-2-2021.md) | 13. 12. 2022 | rozsudok | § 3 | [NSS-SR-5Sžrk-2-2021.md](NSS-SR-5Sžrk-2-2021.md) |

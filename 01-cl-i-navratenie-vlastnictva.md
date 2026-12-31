@@ -61,7 +61,7 @@ Príklad: Pôvodný vlastník zomrel v roku 1999 bez závetu a zanechal manželk
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Cdo/129/2018](https://obcan.justice.sk/content/public/item/785aeccd-4c99-40c9-a56c-4e062ae8cfe7) — 30. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-129-2018.md)
+- *NS SR* [5Cdo/129/2018](https://obcan.justice.sk/content/public/item/785aeccd-4c99-40c9-a56c-4e062ae8cfe7) — 30. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-129-2018.md)
   > „Totiž ustanovenie § 2 ods. 1, 2 a 3 zákona č. 503/2003 Z.z. v znení účinnom do 31. mája 2010 sa vzťahuje na právne nástupníctvo po oprávnenej osobe, ktorá zomrela, čo však nebol daný prípad. Uvedené ustanovenia nijako nevylučujú voľnú dispozíciu oprávnenej osoby s priznaným nárokom počas života ako s inými majetkovými právami.“
   >
   > „Dovolací súd v tomto dovolacom konaní sa plne stotožňuje so závermi, ktoré uviedol dovolací súd v rozhodnutí sp. zn. 7 Cdo 1369/2015 z 23. júna 2016.“
